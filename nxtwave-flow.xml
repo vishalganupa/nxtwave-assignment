@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="NxtWave Onboarding Workflow">
+    <mxGraphModel dx="1104" dy="720" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <mxCell id="start" value="Signup (Day 0)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DFF0D8;strokeColor=#2E7D32;" vertex="1" parent="1">
+          <mxGeometry x="160" y="40" width="140" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="welcome" value="Send: WhatsApp, SMS, Email (Welcome)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F4FF;strokeColor=#0D47A1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="140" width="340" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="day1" value="Day 1: Check Profile Completion" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#F57C00;" vertex="1" parent="1">
+          <mxGeometry x="160" y="240" width="200" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="complete" value="Complete → Send Congratulatory msg → Exit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;" vertex="1" parent="1">
+          <mxGeometry x="20" y="360" width="260" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="incomplete" value="Incomplete → Enter Reminder Loop (Day 1–3)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#F57C00;" vertex="1" parent="1">
+          <mxGeometry x="380" y="360" width="280" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="reminderLoop" value="Reminder Loop: Send WhatsApp reminder" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;" vertex="1" parent="1">
+          <mxGeometry x="420" y="460" width="340" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="waDeliver" value="WhatsApp Delivered?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0277BD;" vertex="1" parent="1">
+          <mxGeometry x="420" y="560" width="200" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="wait24" value="If Delivered → Wait 24h → Recheck Profile" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFDE7;strokeColor=#F9A825;" vertex="1" parent="1">
+          <mxGeometry x="220" y="680" width="300" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="smsBackup" value="If WA Fails → Send SMS backup (immediately)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#C62828;" vertex="1" parent="1">
+          <mxGeometry x="640" y="680" width="300" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="finalEmail" value="After Day 3 → Send Final Email Reminder → End" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="820" width="360" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="start" target="welcome">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="welcome" target="day1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="day1" target="complete">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="day1" target="incomplete">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="incomplete" target="reminderLoop">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="reminderLoop" target="waDeliver">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="waDeliver" target="wait24">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="waDeliver" target="smsBackup">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="wait24" target="day1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="smsBackup" target="day1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="day1" target="finalEmail">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
